@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.venv-build/
+build/
+dist/
+*.exe
+*.evtx
+*.dmp
+*.jsonl
+observation.lock
+report.txt
+observation-report.txt
+.env
+.env.*

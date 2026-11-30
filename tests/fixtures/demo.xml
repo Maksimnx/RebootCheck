@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Events xmlns:w="http://schemas.microsoft.com/win/2004/08/events/event">
+  <w:Event>
+    <w:System><w:Provider Name="EventLog"/><w:EventID>6013</w:EventID>
+      <w:TimeCreated SystemTime="2026-11-20T15:25:00Z"/><w:EventRecordID>401</w:EventRecordID>
+      <w:Channel>System</w:Channel></w:System>
+  </w:Event>
+  <w:Event>
+    <w:System><w:Provider Name="Microsoft-Windows-Kernel-General"/><w:EventID>12</w:EventID>
+      <w:TimeCreated SystemTime="2026-11-20T15:46:00.1000000Z"/><w:EventRecordID>402</w:EventRecordID>
+      <w:Channel>System</w:Channel></w:System>
+  </w:Event>
+  <w:Event>
+    <w:System><w:Provider Name="Microsoft-Windows-Kernel-Power"/><w:EventID>41</w:EventID>
+      <w:TimeCreated SystemTime="2026-11-20T15:46:03Z"/><w:EventRecordID>403</w:EventRecordID>
+      <w:Channel>System</w:Channel></w:System>
+    <w:EventData><w:Data Name="BugcheckCode">159</w:Data>
+      <w:Data Name="PowerButtonTimestamp">0</w:Data></w:EventData>
+  </w:Event>
+  <w:Event>
+    <w:System><w:Provider Name="EventLog"/><w:EventID>6008</w:EventID>
+      <w:TimeCreated SystemTime="2026-11-20T15:46:07Z"/><w:EventRecordID>404</w:EventRecordID>
+      <w:Channel>System</w:Channel></w:System>
+  </w:Event>
+  <w:Event>
+    <w:System><w:Provider Name="Microsoft-Windows-WER-SystemErrorReporting"/><w:EventID>1001</w:EventID>
+      <w:TimeCreated SystemTime="2026-11-20T15:47:00Z"/><w:EventRecordID>405</w:EventRecordID>
+      <w:Channel>System</w:Channel><w:Computer>DEMO-PC</w:Computer></w:System>
+    <w:EventData><w:Data Name="param1">0x0000009f (0x3, 0x0, 0x0, 0x0)</w:Data>
+      <w:Data Name="param2">C:\Windows\MEMORY.DMP</w:Data></w:EventData>
+  </w:Event>
+  <w:Event>
+    <w:System><w:Provider Name="EventLog"/><w:EventID>6013</w:EventID>
+      <w:TimeCreated SystemTime="2026-11-20T16:00:00Z"/><w:EventRecordID>406</w:EventRecordID>
+      <w:Channel>System</w:Channel></w:System>
+  </w:Event>
+</Events>

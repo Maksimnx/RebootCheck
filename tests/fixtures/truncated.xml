@@ -1,0 +1,7 @@
+<Events>
+  <Event><System><Provider Name="Microsoft-Windows-Kernel-Power"/><EventID>41</EventID>
+    <TimeCreated SystemTime="2026-11-20T15:46:03Z"/><EventRecordID>403</EventRecordID>
+    <Channel>System</Channel></System>
+    <EventData><Data Name="BugcheckCode">159</Data></EventData>
+  </Event>
+  <Event><System>
